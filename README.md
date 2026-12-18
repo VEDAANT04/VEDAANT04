@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-header.svg" width="100%" alt="Vedaant Gawas — Aspiring AI Engineer. Generative AI, Deep Learning, Computer Vision. Open to roles." />
+<img src="https://raw.githubusercontent.com/VEDAANT04/VEDAANT04/f2c7300011dcc89c42f93ca5e8fffaa44496593a/assets/profile-header.svg" width="100%" alt="Vedaant Gawas — Aspiring AI Engineer. Machine Learning, Generative AI and Computer Vision." />
 
 <br/>
 
