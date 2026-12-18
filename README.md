@@ -1,58 +1,14 @@
 <div align="center">
 
-# Hi, I'm Vedaant Gawas 👋
+# Vedaant Gawas
 
-### AI Engineer in the Making | Machine Learning | Generative AI
+### Aspiring AI Engineer · Applied Machine Learning · Generative AI
 
-*Building intelligent systems. Exploring ideas. Turning AI concepts into real-world applications.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Building+intelligent+AI+applications;LLMs+%C2%B7+RAG+%C2%B7+MCP;Deep+Learning+%C2%B7+Computer+Vision;Explainable+ML+%C2%B7+Edge+AI" alt="AI engineering focus areas" />
 
-<br>
+Building AI systems that connect models, data, software, and real-world applications.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Machine+Learning+%26+Deep+Learning;Generative+AI+%26+RAG;NLP+%26+Computer+Vision;Building+Real-World+AI+Applications" alt="Typing SVG" />
-
-</div>
-
----
-
-## About Me
-
-I'm an aspiring **AI Engineer** with a strong interest in building intelligent applications using Machine Learning, Deep Learning, and Generative AI.
-
-My focus is on translating AI concepts into practical solutions through hands-on development, experimentation, and continuous learning.
-
-- 🔭 **Currently Working On:** End-to-end AI/ML and Generative AI applications
-- 🧠 **Core Interests:** Deep Learning, LLMs, RAG, NLP & Computer Vision
-- ⚙️ **Engineering Focus:** Python, APIs, Model Deployment & MLOps
-- 🎯 **Goal:** Building scalable, real-world AI solutions
-
----
-
-## Tech Stack
-
-<div align="center">
-
-**Programming & Development**
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,react,git,github,vscode&theme=dark" alt="Programming and Development Skills" />
-
-<br><br>
-
-**Machine Learning & Deep Learning**
-
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark" alt="Machine Learning and Deep Learning Skills" />
-
-<br><br>
-
-**AI & Data Technologies**
-
-<br>
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Transformers](https://img.shields.io/badge/Transformers-20232A?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-4B0082?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-008080?style=for-the-badge)
+[![Open to AI/ML roles](https://img.shields.io/badge/Open%20to-AI%20%2F%20ML%20Roles-238636?style=flat-square)](https://github.com/VEDAANT04) [![Explore my work](https://img.shields.io/badge/Explore-My%20Repositories-0969DA?style=flat-square&logo=github&logoColor=white)](https://github.com/VEDAANT04?tab=repositories)
 
 </div>
 
@@ -60,56 +16,73 @@ My focus is on translating AI concepts into practical solutions through hands-on
 
 ## Featured Projects
 
-### 🐕 AI-Powered Quadruped RoboDog
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/VEDAANT04/advanced-rag-mcp-assistant">Advanced RAG & MCP Assistant ↗</a></h3>
+<strong>Generative AI · Document Intelligence</strong>
+<p>PDF question answering with semantic search, multi-query retrieval, reciprocal rank fusion, and grounded Gemini responses.</p>
+<code>Python</code> <code>ChromaDB</code> <code>Gemini</code> <code>RAG</code> <code>MCP</code>
+<br><br>
+<a href="https://github.com/VEDAANT04/advanced-rag-mcp-assistant"><img src="https://img.shields.io/badge/View%20Repository-0969DA?style=flat-square&logo=github&logoColor=white" alt="View RAG repository"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/VEDAANT04/brain-tumor-mri-classifier">Brain Tumor MRI Classifier ↗</a></h3>
+<strong>Deep Learning · Explainable AI</strong>
+<p>ResNet18-based MRI image classification with transfer learning, Grad-CAM visual explanations, and a Streamlit interface.</p>
+<p><strong>93.25% test accuracy</strong> (project-reported result).</p>
+<code>PyTorch</code> <code>ResNet18</code> <code>Grad-CAM</code> <code>Streamlit</code>
+<br><br>
+<a href="https://github.com/VEDAANT04/brain-tumor-mri-classifier"><img src="https://img.shields.io/badge/View%20Repository-0969DA?style=flat-square&logo=github&logoColor=white" alt="View MRI classifier repository"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/VEDAANT04/explainable-network-intrusion-detection">Network Intrusion Detection ↗</a></h3>
+<strong>Machine Learning · Cybersecurity</strong>
+<p>Explainable intrusion detection using Random Forest and SHAP on the UNSW-NB15 dataset, with a FastAPI backend and Streamlit interface.</p>
+<code>Scikit-learn</code> <code>SHAP</code> <code>FastAPI</code> <code>Streamlit</code>
+<br><br>
+<a href="https://github.com/VEDAANT04/explainable-network-intrusion-detection"><img src="https://img.shields.io/badge/View%20Repository-0969DA?style=flat-square&logo=github&logoColor=white" alt="View intrusion detection repository"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/VEDAANT04/ROBODOG">RoboDog — AI Quadruped ↗</a></h3>
+<strong>Edge AI · Computer Vision · Robotics</strong>
+<p>Team-built Raspberry Pi 5 robotic prototype integrating offline voice commands, object and gesture recognition, and a live camera interface.</p>
+<code>YOLO11n</code> <code>OpenCV</code> <code>MediaPipe</code> <code>Vosk</code>
+<br><br>
+<a href="https://github.com/VEDAANT04/ROBODOG"><img src="https://img.shields.io/badge/View%20Repository-0969DA?style=flat-square&logo=github&logoColor=white" alt="View RoboDog repository"></a>
+</td>
+</tr>
+</table>
 
-**Python | Raspberry Pi 5 | Computer Vision | Robotics**
+## About Me
 
-A quadruped robotic system integrating voice interaction, computer vision, and hardware control to explore intelligent robotic applications.
+I'm an aspiring AI Engineer focused on building practical, end-to-end AI applications — from data preprocessing and model development to evaluation, explainability, APIs, and user-facing interfaces.
 
-### 📚 RAG-Based Document Assistant
+- **Generative AI:** LLM applications, retrieval-augmented generation, semantic search, and MCP.
+- **Applied AI:** Machine learning, deep learning, NLP, computer vision, and edge AI.
+- **Engineering:** Python-based development, REST APIs, reproducible workflows, and model integration.
+- **Currently learning:** Transformer internals, Docker, CI/CD, Kubernetes, and MLOps.
 
-**Python | LLMs | Embeddings | Vector Databases**
+## Technical Toolkit
 
-*In Development*
+<p align="center"><img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,fastapi,react,git,github&theme=dark" alt="Python, PyTorch, Scikit-learn, OpenCV, FastAPI, React, Git, GitHub"></p>
 
-An intelligent document question-answering application leveraging Retrieval-Augmented Generation for context-aware responses.
-
-### 🧠 Transformer-Based Text Summarization
-
-**Python | PyTorch | Hugging Face | NLP**
-
-An NLP application utilizing Transformer-based models to generate concise and meaningful text summaries.
-
----
-
-## Currently Exploring
-
-```text
-AI Engineering
-│
-├── Machine Learning & Deep Learning
-├── Generative AI & LLM Applications
-├── Retrieval-Augmented Generation
-├── Computer Vision & Robotics
-└── Model Deployment & MLOps
-```
+| Area | Technologies |
+|:--|:--|
+| **ML & Data** | Python, NumPy, Pandas, Scikit-learn, SHAP |
+| **Deep Learning & Vision** | PyTorch, ResNet18, OpenCV, YOLO, MediaPipe, Grad-CAM |
+| **GenAI & NLP** | Hugging Face, Transformers, Gemini, RAG, ChromaDB, MCP |
+| **Application Development** | FastAPI, Streamlit, React, Git, GitHub |
+| **Edge AI & Robotics** | Raspberry Pi 5, Vosk, camera streaming |
 
 ---
 
 <div align="center">
 
-### Let's Connect
+**Open to entry-level AI Engineer, ML Engineer, and Generative AI opportunities.**
 
-<a href="https://github.com/VEDAANT04">
-  <img src="https://img.shields.io/badge/GitHub-VEDAANT04-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-</a>
-
-<br><br>
-
-**Open to AI/ML opportunities, collaborations, and innovative projects.**
-
-<br>
-
-*“Learn by building. Improve by experimenting.”*
+[Explore all repositories →](https://github.com/VEDAANT04?tab=repositories)
 
 </div>
